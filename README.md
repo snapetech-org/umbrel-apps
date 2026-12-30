@@ -4,6 +4,10 @@ This repository contains the app packages published in the official Umbrel App S
 
 Browse the store at https://apps.umbrel.com.
 
+[Submit a package](#contributing) · [Store requirements](#app-store-standard) · [Badges](#app-store-badges) · [Local checks](#security-scanning)
+
+Use this fork to prepare an app package or review an update. Open an existing package directory, compare its metadata with its Compose definition and check the data mounts before testing an upgrade. Changes in this fork reach users only through a published store.
+
 ## Contributing
 
 The easiest way to contribute is to send your coding agent to this repository and have it read `AGENTS.md`. That file helps the agent choose the right repo-local skill for the work: packaging an existing app, updating an App Store package, testing a package, or building a self-hosted app that can be packaged for the App Store.
@@ -42,4 +46,4 @@ https://apps.umbrel.com/badge-light.svg
 
 ## Security scanning
 
-Run scripts/security-scan-local.sh for local Semgrep Community Edition and applicable Trivy scans. Public GitHub Actions workflows run these scans on changes and weekly, alongside any existing CodeQL workflow. See docs/security-scanning.md for offline setup and updates. Run scripts/install-security-hooks.sh once to enable the staged Semgrep pre-commit hook.
+Run scripts/security-scan-local.sh for local Semgrep Community Edition and applicable Trivy scans. Public GitHub Actions workflows run these scans on changes and weekly, alongside any existing CodeQL workflow. See [the scanning guide](docs/security-scanning.md) for offline setup and updates. Run scripts/install-security-hooks.sh once to enable the staged Semgrep pre-commit hook.
